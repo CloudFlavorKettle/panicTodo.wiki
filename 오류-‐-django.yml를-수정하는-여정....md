@@ -12,7 +12,7 @@ django를 github actions에서 지원하는 configure가 보여서 무심코 클
 <img width="752" alt="image" src="https://github.com/CloudFlavorKettle/panicTodo/assets/75537760/0098ab0b-cb49-4312-8e77-88aab840d29c">
 
 갑자기 파이썬 버전을 3.1로 인식한것. 찾아보니 python-version: ['3.10'] 식으로 문자열로 넣어야 3.10버전을 인식한다.
-python-version: [3.10]는 3.1로 인식했다. 아마 버전 인식에 int가 쓰이는 모양.
+python-version: [3.10]는 3.1로 인식했다. 아마 버전 인식에 float가 쓰이는 모양.
 
 <img width="831" alt="image" src="https://github.com/CloudFlavorKettle/panicTodo/assets/75537760/904f2271-3c5a-488e-8941-dc6385e889f7">
 
